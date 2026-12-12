@@ -2,6 +2,7 @@
 
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/)
 [![Dependencies](https://img.shields.io/badge/Dependencies-Init--only%20(zero%20external)-brightgreen)](#verification)
+[![unsolved-science PR #4935](https://img.shields.io/badge/unsolved--science-PR%20%234935-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4935)
 
 A complete, standalone Lean 4 (`v4.36.0`, `Init`-only) **disproof** of **Problem 7 (Conjecture 2)** from A. I. Bandura and O. B. Skaskiv, *Open problems for entire functions of bounded index in direction*, *Matematychni Studii* **43**(1), 2015, pp. 103–109 (DOI: `10.15330/ms.43.1.103-109`), together with a simultaneous **affirmative resolution** of **Skaskiv (2018) Problem 6** (*Mat. Stud.* **49**(1), p. 111 = Bandura & Skaskiv, *Ukr. Math. J.* **69**(3), 2017, Problem 3).
 
