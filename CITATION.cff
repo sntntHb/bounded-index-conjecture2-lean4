@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Disproof of Bandura & Skaskiv (2015) Problem 7 (Conjecture 2) and Affirmative Resolution of Skaskiv (2018) Problem 6"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/bounded-index-conjecture2-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-16"
