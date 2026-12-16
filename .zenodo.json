@@ -1,0 +1,16 @@
+{
+  "title": "Disproof of Bandura & Skaskiv (2015) Problem 7 (Conjecture 2) and Affirmative Resolution of Skaskiv (2018) Problem 6",
+  "description": "A complete, standalone Lean 4 (v4.36.0, Init-only) disproof of Problem 7 (Conjecture 2) from A. I. Bandura and O. B. Skaskiv, Open problems for entire functions of bounded index in direction, Matematychni Studii 43(1), 2015, pp. 103–109 (DOI: 10.15330/ms.43.1.103-109), together with a simultaneous affirmative resolution of Skaskiv (2018) Problem 6 (Mat. Stud. 49(1), p. 111 = Bandura & Skaskiv, Ukr. Math. J. 69(3), 2017, Problem 3).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ]
+}
